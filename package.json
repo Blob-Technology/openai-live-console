@@ -23,7 +23,7 @@
     "proxy-from-env": "1.1.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "ws": "8.21.3"
+    "ws": "8.23.3"
   },
   "devDependencies": {
     "@types/node": "24.12.2",
@@ -34,6 +34,6 @@
     "@vitejs/plugin-react": "6.1.1",
     "prettier": "3.6.2",
     "typescript": "5.9.3",
-    "vite": "8.2.2"
+    "vite": "8.4.4"
   }
 }
